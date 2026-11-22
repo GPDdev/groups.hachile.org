@@ -61,6 +61,8 @@ h1 em{font-style:normal;color:#458f6b}
 .wechat-card .button{white-space:nowrap}
 .platform-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:16px;padding:18px 24px;border:1px solid var(--line);border-radius:16px;background:#fff;font-size:13px}
 .platform-links strong{margin-right:auto}.platform-links a{color:#397c58;font-weight:700;white-space:nowrap}.platform-links a:hover{text-decoration:underline}
+.wechat-community{align-items:flex-start;justify-content:space-between;padding:28px}.wechat-community h3{font-size:24px;line-height:1.4;margin:0}.wechat-community p{color:var(--muted);line-height:1.8;margin:10px 0 0}
+.wechat-community-links{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:18px}
 .directory-section{padding-top:90px;padding-bottom:130px}
 .directory-count{font-size:40px;line-height:1;letter-spacing:-.06em;font-weight:700;white-space:nowrap}
 .directory-count small{font-size:11px;letter-spacing:.15em;color:var(--muted);margin-left:5px}
