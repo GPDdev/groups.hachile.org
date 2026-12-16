@@ -18,13 +18,9 @@ document.addEventListener('click', async (event) => {
 const search = document.querySelector('#group-search');
 if (search) {
   const groups = [...document.querySelectorAll('.group')];
-  const categories = [...document.querySelectorAll('.category:not([data-folded-count])')];
-  const folded = document.querySelector('[data-folded-count]');
-  const foldedCount = Number(folded.dataset.foldedCount);
-  const link = folded.querySelector('a');
-  const directory = link.href;
-  const label = link.querySelector('span');
-  const defaultLabel = label.textContent;
+  const categories = [...document.querySelectorAll('.category')];
+  const hiddenNotice = document.querySelector('[data-hidden-count]');
+  const total = groups.length + Number(hiddenNotice.dataset.hiddenCount);
 
   function updateResults() {
     const query = search.value.trim().toLocaleLowerCase();
@@ -37,11 +33,10 @@ if (search) {
     for (const category of categories) {
       category.hidden = !category.querySelector('.group:not([hidden])');
     }
+    hiddenNotice.hidden = Boolean(query);
     document.querySelector('#search-count').textContent = query
-      ? `未折叠群中找到 ${visible} 个`
-      : `共 ${visible + foldedCount} 个群`;
-    label.textContent = query ? '在 Cloudsdale 搜索已折叠的群聊' : defaultLabel;
-    link.href = query ? directory + '?q=' + encodeURIComponent(search.value.trim()) : directory;
+      ? `找到 ${visible} 个群`
+      : `共 ${total} 个群`;
   }
   search.addEventListener('input', updateResults);
   window.addEventListener('pageshow', updateResults);
