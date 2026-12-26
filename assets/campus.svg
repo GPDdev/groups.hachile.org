@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 180" fill="none">
+<defs><pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#548865" stroke-width="1.7"/></pattern>
+<g id="tree"><path d="M-18 0Q-26-14-13-28Q-18-44-5-50Q-4-63 4-59Q13-53 12-42Q21-35 16-24Q26-13 15-1Q1 8-18 0Z" fill="#96c6a1"/><path d="M0 13V-40M-10-25L0-14L8-26"/></g>
+<g id="door"><path d="M0 0H18V54H0Z" fill="#fffcdf"/><path d="M3 3H15V54H3ZM3 14H15M9 3V54" fill="#adceb1"/><path d="M-2-2H20V2H-2Z" fill="#fff9dc"/></g></defs>
+<circle cx="158" cy="89" r="66" fill="#f5d287"/>
+<g stroke="#386d55" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 101H250V174H32Z" fill="#ebf2d8"/><path d="M6 177L28 167H255M29 101H251L229 86H50Z" fill="#8abd98"/><path d="M30 105H250M48 93H237"/>
+<use href="#door" x="46" y="113"/><use href="#door" x="70" y="113"/><use href="#door" x="202" y="113"/><use href="#door" x="226" y="113"/>
+<path d="M89 72L145 49L202 72V169H89Z" fill="#fbf7db"/><path d="M96 79H194V166H96Z" fill="url(#lines)"/>
+<path d="M107 164V98Q145 73 183 98V164Z" fill="#82b594"/>
+<path d="M124 164V110C124 80 167 80 167 110V164Z" fill="#faf3d5"/>
+<path d="M128 164V112C128 85 163 85 163 112V164Z" fill="#547e65"/><path d="M145 91V163M129 111H162" stroke="#cee5bc"/>
+<path d="M85 73H205V80H85ZM83 72L145 43L207 72ZM101 68L145 49L189 68Z" fill="#faf6dd"/>
+<path d="M82 72L145 43L208 72M96 85H195" stroke-width="3"/><circle cx="145" cy="60" r="5" fill="#f7ce73"/>
+<g fill="#fdf8de"><path d="M95 85H104V165H95ZM111 85H119V165H111ZM171 85H179V165H171ZM187 85H196V165H187Z"/><path d="M87 163H204V169H87ZM80 169H211V175H80ZM73 175H218V181H73Z"/></g>
+<use href="#tree" x="42" y="163"/><use href="#tree" x="236" y="167"/><path d="M26 180Q5 169 27 159Q42 145 52 161Q68 150 82 165L89 180M205 180Q196 164 221 159Q236 147 246 157L268 152V186" fill="#90c39c"/>
+<path d="M41 58Q49 55 56 62Q60 53 69 55M72 38Q78 35 82 41Q84 35 91 35M207 37Q213 36 218 42Q220 34 228 35"/>
+</g></svg>
